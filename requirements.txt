@@ -1,0 +1,4 @@
+pandas
+numpy
+scipy
+matplotlibpython src/portfolio_optimization.py
